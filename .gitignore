@@ -1,0 +1,12 @@
+# sistema
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# editores
+.vscode/
+.idea/
+
+# o site não tem build, mas o npx pode deixar rastro
+node_modules/

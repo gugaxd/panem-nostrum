@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Panem Nostrum — padaria e confeitaria artesanal sob encomenda</title>
+<meta name="description" content="Bolos, empadões e sobremesas feitos à mão, em pequenas fornadas e sob encomenda. Sem loja física: do forno direto para a sua mesa.">
+<meta name="theme-color" content="#14100C">
+<meta property="og:title" content="Panem Nostrum">
+<meta property="og:description" content="Bolos, empadões e sobremesas sob encomenda. Sem loja física — só forno, mãos e hora marcada.">
+<meta property="og:image" content="assets/img/hero-croissants.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..900,0..100,0..1;1,9..144,300..900,0..100,0..1&family=Inter+Tight:ital,wght@0,300..700;1,300..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<!-- a foto de abertura é o maior elemento da primeira tela: puxa junto com o CSS -->
+<link rel="preload" as="image" href="assets/img/hero-croissants.jpg"
+      imagesrcset="assets/img/hero-croissants-800.jpg 800w, assets/img/hero-croissants-1200.jpg 1200w, assets/img/hero-croissants.jpg 1600w"
+      imagesizes="100vw" fetchpriority="high">
+<!-- sem JS o site continua legível: nada depende de script para aparecer -->
+<noscript><style>
+  .hero__title .line>span{transform:none}
+  .hero__sub,.hero .eyebrow,.reveal{opacity:1;transform:none}
+  .manifesto{height:auto}
+  .manifesto__sticky{position:relative;height:auto;padding:clamp(90px,14vh,170px) var(--pad)}
+  .manifesto__foot{opacity:1}
+  .proc__step{opacity:1}
+  .rail{height:auto}
+  .rail__sticky{position:relative;height:auto;padding:clamp(90px,14vh,170px) 0}
+  .rail__track{overflow-x:auto}
+  [data-lazy-row]{display:none}      /* sem JS vale a faixa estática do <noscript> */
+  .where__bg{background:url(assets/img/rolls-canela-800.jpg) center/cover no-repeat}
+</style></noscript>
+</head>
+<body id="top">
+
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span data-progress></span></div>
+
+<a class="skip" href="#vitrine">Pular para a vitrine</a>
+
+<!-- ============ CABEÇALHO ============ -->
+<header class="hdr" data-hdr>
+  <a class="brand" href="#top" aria-label="Panem Nostrum, página inicial">
+    <!-- LOGO: troque assets/img/logo.svg pelo arquivo definitivo (SVG ou PNG transparente) -->
+    <img class="brand__mark" src="assets/img/logo.svg" alt="" width="30" height="30" onerror="this.remove()">
+    <span class="brand__txt">Panem <em>Nostrum</em></span>
+  </a>
+  <nav class="nav" id="menu" aria-label="Seções">
+    <a href="#processo">Processo</a>
+    <a href="#vitrine">Vitrine</a>
+    <a href="#encomendar">Encomendar</a>
+    <a href="#contato">Contato</a>
+    <a class="nav__wa" href="https://wa.me/5548900000000" target="_blank" rel="noopener">WhatsApp (48) 90000-0000</a>
+  </nav>
+  <a class="btn btn--sm" href="https://wa.me/5548900000000" target="_blank" rel="noopener">Encomendar</a>
+  <!-- só aparece em telas pequenas -->
+  <button class="navbtn" type="button" data-navbtn aria-expanded="false" aria-controls="menu">
+    <span class="navbtn__bars" aria-hidden="true"><i></i><i></i></span>
+    <span class="navbtn__label">Menu</span>
+  </button>
+</header>
+
+<!-- atalho fixo de encomenda no celular, ao alcance do polegar -->
+<a class="fab" href="https://wa.me/5548900000000" target="_blank" rel="noopener">Encomendar</a>
+
+<main>
+
+<!-- ============ 1. HERO ============ -->
+<section class="hero" data-scene="hero">
+  <div class="hero__sticky">
+    <figure class="hero__media">
+      <img decoding="async" src="assets/img/hero-croissants.jpg" srcset="assets/img/hero-croissants-800.jpg 800w, assets/img/hero-croissants-1200.jpg 1200w, assets/img/hero-croissants.jpg 1600w" sizes="100vw" alt="Croissants recém-assados sob uma chuva de açúcar de confeiteiro" fetchpriority="high">
+      <span class="hero__veil"></span>
+    </figure>
+    <div class="hero__inner">
+      <p class="eyebrow eyebrow--light">Padaria &amp; confeitaria artesanal</p>
+      <h1 class="hero__title">
+        <span class="line"><span>Panem</span></span>
+        <span class="line"><span><em>Nostrum</em></span></span>
+      </h1>
+      <p class="hero__sub">Bolos, empadões e sobremesas feitos à mão, em pequenas fornadas.<br>
+        Sem loja, sem vitrine na rua — só forno, mãos e hora marcada.</p>
+    </div>
+    <div class="hero__cue" aria-hidden="true"><span class="hero__cueline"></span>role devagar</div>
+  </div>
+</section>
+
+<!-- ============ 2. MANIFESTO ============ -->
+<section class="manifesto" data-scene="manifesto">
+  <div class="manifesto__sticky">
+    <p class="latin" aria-hidden="true">panem nostrum quotidianum</p>
+    <p class="manifesto__text" data-words>
+      O nosso pão de cada dia. Não temos endereço para você visitar: temos um forno que acende cedo, uma bancada de mármore e o seu nome anotado à mão na lista do dia.
+    </p>
+    <p class="manifesto__foot">Este site é uma vitrine. Não vende nada — só mostra o que sai do forno.</p>
+  </div>
+</section>
+
+<!-- ============ 3. PROCESSO ============ -->
+<section class="proc" id="processo" data-scene="proc">
+  <div class="proc__head reveal">
+    <p class="eyebrow">Como a coisa acontece</p>
+    <h2 class="h2">Quatro etapas,<br>nenhum atalho</h2>
+  </div>
+
+  <div class="proc__grid">
+    <div class="proc__media">
+      <figure class="proc__img is-active"><img decoding="async" src="assets/img/origem-trigo.jpg" srcset="assets/img/origem-trigo-800.jpg 800w, assets/img/origem-trigo-1200.jpg 1200w, assets/img/origem-trigo.jpg 1600w" sizes="(min-width:1000px) 46vw, 92vw" alt="Pães rústicos e espigas de trigo sobre madeira" loading="lazy"></figure>
+      <figure class="proc__img"><img decoding="async" src="assets/img/maos-massa.jpg" srcset="assets/img/maos-massa-800.jpg 800w, assets/img/maos-massa-1200.jpg 1200w, assets/img/maos-massa.jpg 1600w" sizes="(min-width:1000px) 46vw, 92vw" alt="Mãos sovando massa branca em uma bancada enfarinhada" loading="lazy"></figure>
+      <figure class="proc__img"><img decoding="async" src="assets/img/forno-fornadas.jpg" srcset="assets/img/forno-fornadas-800.jpg 800w, assets/img/forno-fornadas-1200.jpg 1200w, assets/img/forno-fornadas.jpg 1600w" sizes="(min-width:1000px) 46vw, 92vw" alt="Bandejas de folhados recém-saídos do forno" loading="lazy"></figure>
+      <figure class="proc__img"><img decoding="async" src="assets/img/caixas-entrega.jpg" srcset="assets/img/caixas-entrega-800.jpg 800w, assets/img/caixas-entrega-1200.jpg 1200w, assets/img/caixas-entrega.jpg 1600w" sizes="(min-width:1000px) 46vw, 92vw" alt="Caixas brancas de doces lacradas e prontas para entrega" loading="lazy"></figure>
+      <span class="proc__count" data-proc-count>01</span>
+    </div>
+
+    <ol class="proc__steps">
+      <li class="proc__step" data-proc-step>
+        <span class="proc__num">01</span>
+        <h3>A matéria-prima</h3>
+        <p>Farinha boa, manteiga de verdade, ovo caipira e fruta da estação. Se o ingrediente não presta para a nossa mesa, não vai para a sua.</p>
+      </li>
+      <li class="proc__step" data-proc-step>
+        <span class="proc__num">02</span>
+        <h3>A massa</h3>
+        <p>Tudo à mão, em fornada pequena. A massa descansa o tempo que ela precisa — não o tempo que a pressa manda.</p>
+      </li>
+      <li class="proc__step" data-proc-step>
+        <span class="proc__num">03</span>
+        <h3>O forno</h3>
+        <p>Assamos no dia da entrega. Nada fica pronto na véspera esperando comprador aparecer.</p>
+      </li>
+      <li class="proc__step" data-proc-step>
+        <span class="proc__num">04</span>
+        <h3>A entrega</h3>
+        <p>Sai do forno, descansa, é embalado e vai direto para a sua casa. Entre o nosso forno e a sua mesa não existe prateleira.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ 4. VITRINE (abertura) ============ -->
+<section class="vitrine" id="vitrine">
+  <div class="vitrine__inner">
+    <p class="eyebrow reveal">A vitrine</p>
+    <h2 class="display reveal">O que sai<br>do nosso forno</h2>
+    <p class="lede reveal">Quatro famílias e uma lista que muda com a estação. Tudo sob encomenda, com no mínimo <strong>48 horas</strong> de antecedência.</p>
+  </div>
+</section>
+
+<!-- ============ 5. BOLOS (trilho horizontal) ============ -->
+<section class="rail" id="bolos" data-scene="rail">
+  <div class="rail__sticky">
+    <header class="rail__head">
+      <p class="eyebrow">Família 01</p>
+      <h2 class="h2">Bolos</h2>
+      <p class="rail__hint" aria-hidden="true">continue rolando</p>
+    </header>
+    <div class="rail__track" data-rail-track>
+      <article class="card">
+        <figure><img decoding="async" src="assets/img/bolo-chocolate.jpg" srcset="assets/img/bolo-chocolate-800.jpg 800w, assets/img/bolo-chocolate-1200.jpg 1200w, assets/img/bolo-chocolate.jpg 1600w" sizes="(min-width:1400px) 400px, (min-width:1000px) 30vw, 250px" alt="Bolo de chocolate com ganache escorrendo pelas laterais" loading="lazy"></figure>
+        <div class="card__body">
+          <h3>Chocolate belga</h3>
+          <p>Quatro camadas de massa úmida, ganache firme e uma calda que escorre sozinha pela borda.</p>
+          <span class="tag">aro 20 · 25 · 30 cm</span>
+        </div>
+      </article>
+      <article class="card">
+        <figure><img decoding="async" src="assets/img/bolo-framboesa.jpg" srcset="assets/img/bolo-framboesa-800.jpg 800w, assets/img/bolo-framboesa-1200.jpg 1200w, assets/img/bolo-framboesa.jpg 1600w" sizes="(min-width:1400px) 400px, (min-width:1000px) 30vw, 250px" alt="Fatia de bolo branco com creme e framboesas frescas" loading="lazy"></figure>
+        <div class="card__body">
+          <h3>Naked de framboesa</h3>
+          <p>Massa branca, chantilly de baunilha e framboesa fresca. Sem corante, sem cobertura pesada.</p>
+          <span class="tag">aro 20 · 25 cm</span>
+        </div>
+      </article>
+      <article class="card">
+        <figure><img decoding="async" src="assets/img/bolo-festa.jpg" srcset="assets/img/bolo-festa-800.jpg 800w, assets/img/bolo-festa-1200.jpg 1200w, assets/img/bolo-festa.jpg 1600w" sizes="(min-width:1400px) 400px, (min-width:1000px) 30vw, 250px" alt="Bolo rosa com granulado colorido e cobertura escorrida" loading="lazy"></figure>
+        <div class="card__body">
+          <h3>Bolo de festa</h3>
+          <p>Confeito, cor e cobertura escorrida. Para o aniversário que precisa aguentar a foto e a segunda fatia.</p>
+          <span class="tag">personalizado</span>
+        </div>
+      </article>
+      <article class="card">
+        <figure><img decoding="async" src="assets/img/bolo-camadas.jpg" srcset="assets/img/bolo-camadas-800.jpg 800w, assets/img/bolo-camadas-1200.jpg 1200w, assets/img/bolo-camadas.jpg 1600w" sizes="(min-width:1400px) 400px, (min-width:1000px) 30vw, 250px" alt="Bolo de várias camadas coloridas cortado ao meio" loading="lazy"></figure>
+        <div class="card__body">
+          <h3>Camadas</h3>
+          <p>Cinco camadas, cinco sabores, uma surpresa na hora do corte. Escolhemos junto com você.</p>
+          <span class="tag">sob consulta</span>
+        </div>
+      </article>
+      <article class="card">
+        <figure><img decoding="async" src="assets/img/bolo-espelhado.jpg" srcset="assets/img/bolo-espelhado-800.jpg 800w, assets/img/bolo-espelhado-1200.jpg 1200w, assets/img/bolo-espelhado.jpg 1600w" sizes="(min-width:1400px) 400px, (min-width:1000px) 30vw, 250px" alt="Bolo com cobertura espelhada cor de damasco" loading="lazy"></figure>
+        <div class="card__body">
+          <h3>Espelhado de damasco</h3>
+          <p>Mousse leve sob glaçagem espelhada. Pede cinco dias de antecedência — e vale a espera.</p>
+          <span class="tag">5 dias</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. SALGADOS ============ -->
+<section class="salg" id="salgados">
+  <div class="salg__intro">
+    <p class="eyebrow reveal">Família 02</p>
+    <h2 class="h2 reveal">Empadões<br>&amp; salgados</h2>
+    <p class="lede reveal">Massa amanteigada feita no dia, recheio cozido devagar. Vão inteiros, na travessa, prontos para voltar ao forno antes de servir.</p>
+  </div>
+  <div class="salg__grid">
+    <article class="tile tile--tall reveal">
+      <figure><img decoding="async" src="assets/img/empadao.jpg" srcset="assets/img/empadao-800.jpg 800w, assets/img/empadao-1200.jpg 1200w, assets/img/empadao.jpg 1600w" sizes="(min-width:1000px) 31vw, (min-width:641px) 47vw, 92vw" alt="Empadões dourados servidos em prato estampado" loading="lazy"></figure>
+      <div class="tile__body">
+        <h3>Empadão de frango</h3>
+        <p>Massa que quebra no garfo, frango desfiado no caldo da casa e requeijão cremoso.</p>
+      </div>
+    </article>
+    <article class="tile reveal">
+      <figure><img decoding="async" src="assets/img/quiche.jpg" srcset="assets/img/quiche-800.jpg 800w, assets/img/quiche-1200.jpg 1200w, assets/img/quiche.jpg 1600w" sizes="(min-width:1000px) 31vw, (min-width:641px) 47vw, 92vw" alt="Fatia de quiche com recheio dourado e tomate" loading="lazy"></figure>
+      <div class="tile__body">
+        <h3>Quiche de alho-poró</h3>
+        <p>Base crocante, creme de queijos e alho-poró suado na manteiga.</p>
+      </div>
+    </article>
+    <article class="tile reveal">
+      <figure><img decoding="async" src="assets/img/torta-trelica.jpg" srcset="assets/img/torta-trelica-800.jpg 800w, assets/img/torta-trelica-1200.jpg 1200w, assets/img/torta-trelica.jpg 1600w" sizes="(min-width:1000px) 31vw, (min-width:641px) 47vw, 92vw" alt="Torta com massa trançada em treliça sobre bancada enfarinhada" loading="lazy"></figure>
+      <div class="tile__body">
+        <h3>Torta de treliça</h3>
+        <p>Trança feita à mão e recheio da estação: cogumelo, palmito ou carne desfiada.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ 7. SOBREMESAS ============ -->
+<section class="sobre" id="sobremesas">
+  <div class="sobre__intro">
+    <p class="eyebrow reveal">Família 03</p>
+    <h2 class="display reveal">Sobremesas</h2>
+    <p class="lede reveal">Feitas para chegar geladas na sua casa e sair inteiras da caixa.</p>
+  </div>
+  <div class="sobre__grid">
+    <figure class="ph" data-parallax="-40">
+      <img decoding="async" src="assets/img/sobremesa-limao.jpg" srcset="assets/img/sobremesa-limao-800.jpg 800w, assets/img/sobremesa-limao-1200.jpg 1200w, assets/img/sobremesa-limao.jpg 1600w" sizes="(min-width:641px) 45vw, 92vw" alt="Torta de limão com merengue maçaricado" loading="lazy">
+      <figcaption><b>Torta de limão siciliano</b><span>Merengue maçaricado, creme ácido e base amanteigada.</span></figcaption>
+    </figure>
+    <figure class="ph" data-parallax="40">
+      <img decoding="async" src="assets/img/sobremesa-tiramisu.jpg" srcset="assets/img/sobremesa-tiramisu-800.jpg 800w, assets/img/sobremesa-tiramisu-1200.jpg 1200w, assets/img/sobremesa-tiramisu.jpg 1600w" sizes="(min-width:641px) 45vw, 92vw" alt="Fatia de tiramisù com cacau e raspas de chocolate" loading="lazy">
+      <figcaption><b>Tiramisù</b><span>Café coado na hora, mascarpone e cacau. Nada de essência.</span></figcaption>
+    </figure>
+    <figure class="ph" data-parallax="-70">
+      <img decoding="async" src="assets/img/sobremesa-potes.jpg" srcset="assets/img/sobremesa-potes-800.jpg 800w, assets/img/sobremesa-potes-1200.jpg 1200w, assets/img/sobremesa-potes.jpg 1600w" sizes="(min-width:641px) 45vw, 92vw" alt="Potinhos de creme com morango picado" loading="lazy">
+      <figcaption><b>Potes de panna cotta</b><span>Baunilha de verdade e calda de morango. Vai em vidro, volta em vidro.</span></figcaption>
+    </figure>
+    <figure class="ph" data-parallax="20">
+      <img decoding="async" src="assets/img/sobremesa-crepe.jpg" srcset="assets/img/sobremesa-crepe-800.jpg 800w, assets/img/sobremesa-crepe-1200.jpg 1200w, assets/img/sobremesa-crepe.jpg 1600w" sizes="(min-width:641px) 45vw, 92vw" alt="Crepes finos com laranja e creme" loading="lazy">
+      <figcaption><b>Crepe suzette</b><span>Massa fina, laranja caramelizada e um toque de licor.</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ 8. DOCES DE FESTA ============ -->
+<section class="strip" id="doces">
+  <div class="strip__head">
+    <p class="eyebrow reveal">Família 04</p>
+    <h2 class="h2 reveal">Doces de festa<br>e miudezas</h2>
+    <p class="lede reveal">Vendidos por cento ou por caixa, para completar a mesa.</p>
+  </div>
+  <div class="marquee" data-marquee>
+    <ul class="marquee__row" data-lazy-row>
+      <li><img decoding="async" data-src="assets/img/trufas.jpg" data-srcset="assets/img/trufas-800.jpg 800w, assets/img/trufas-1200.jpg 1200w, assets/img/trufas.jpg 1600w" sizes="(min-width:1000px) 20vw, 180px" alt="Trufas de chocolate escuro"><span>Trufas belgas</span></li>
+      <li><img decoding="async" data-src="assets/img/cookies.jpg" data-srcset="assets/img/cookies-800.jpg 800w, assets/img/cookies-1200.jpg 1200w, assets/img/cookies.jpg 1600w" sizes="(min-width:1000px) 20vw, 180px" alt="Cookies com gotas de chocolate em uma cesta"><span>Cookies com gotas</span></li>
+      <li><img decoding="async" data-src="assets/img/cupcakes.jpg" data-srcset="assets/img/cupcakes-800.jpg 800w, assets/img/cupcakes-1200.jpg 1200w, assets/img/cupcakes.jpg 1600w" sizes="(min-width:1000px) 20vw, 180px" alt="Cupcakes de chocolate com cobertura em espiral"><span>Cupcakes de chocolate</span></li>
+      <li><img decoding="async" data-src="assets/img/rolls-canela.jpg" data-srcset="assets/img/rolls-canela-800.jpg 800w, assets/img/rolls-canela-1200.jpg 1200w, assets/img/rolls-canela.jpg 1600w" sizes="(min-width:1000px) 20vw, 180px" alt="Rolinhos de canela polvilhados com açúcar"><span>Rolinhos de canela</span></li>
+      <li><img decoding="async" data-src="assets/img/doces-picole.jpg" data-srcset="assets/img/doces-picole-800.jpg 800w, assets/img/doces-picole-1200.jpg 1200w, assets/img/doces-picole.jpg 1600w" sizes="(min-width:1000px) 20vw, 180px" alt="Picolés de arroz crocante cobertos de chocolate e granulado"><span>Picolé crocante</span></li>
+      <li><img decoding="async" data-src="assets/img/cupcakes-menta.jpg" data-srcset="assets/img/cupcakes-menta-800.jpg 800w, assets/img/cupcakes-menta-1200.jpg 1200w, assets/img/cupcakes-menta.jpg 1600w" sizes="(min-width:1000px) 20vw, 180px" alt="Cupcakes com cobertura verde-menta e granulado"><span>Cupcakes de baunilha</span></li>
+      <li><img decoding="async" data-src="assets/img/pao-fatiado.jpg" data-srcset="assets/img/pao-fatiado-800.jpg 800w, assets/img/pao-fatiado-1200.jpg 1200w, assets/img/pao-fatiado.jpg 1600w" sizes="(min-width:1000px) 20vw, 180px" alt="Pão integral fatiado sobre tábua de madeira"><span>Pão da casa</span></li>
+    </ul>
+    <noscript>
+      <ul class="marquee__row">
+      <li><img decoding="async" src="assets/img/trufas.jpg" srcset="assets/img/trufas-800.jpg 800w, assets/img/trufas-1200.jpg 1200w, assets/img/trufas.jpg 1600w" sizes="(min-width:1000px) 20vw, 180px" alt="Trufas de chocolate escuro" loading="lazy"><span>Trufas belgas</span></li>
+      <li><img decoding="async" src="assets/img/cookies.jpg" srcset="assets/img/cookies-800.jpg 800w, assets/img/cookies-1200.jpg 1200w, assets/img/cookies.jpg 1600w" sizes="(min-width:1000px) 20vw, 180px" alt="Cookies com gotas de chocolate em uma cesta" loading="lazy"><span>Cookies com gotas</span></li>
+      <li><img decoding="async" src="assets/img/cupcakes.jpg" srcset="assets/img/cupcakes-800.jpg 800w, assets/img/cupcakes-1200.jpg 1200w, assets/img/cupcakes.jpg 1600w" sizes="(min-width:1000px) 20vw, 180px" alt="Cupcakes de chocolate com cobertura em espiral" loading="lazy"><span>Cupcakes de chocolate</span></li>
+      <li><img decoding="async" src="assets/img/rolls-canela.jpg" srcset="assets/img/rolls-canela-800.jpg 800w, assets/img/rolls-canela-1200.jpg 1200w, assets/img/rolls-canela.jpg 1600w" sizes="(min-width:1000px) 20vw, 180px" alt="Rolinhos de canela polvilhados com açúcar" loading="lazy"><span>Rolinhos de canela</span></li>
+      <li><img decoding="async" src="assets/img/doces-picole.jpg" srcset="assets/img/doces-picole-800.jpg 800w, assets/img/doces-picole-1200.jpg 1200w, assets/img/doces-picole.jpg 1600w" sizes="(min-width:1000px) 20vw, 180px" alt="Picolés de arroz crocante cobertos de chocolate e granulado" loading="lazy"><span>Picolé crocante</span></li>
+      <li><img decoding="async" src="assets/img/cupcakes-menta.jpg" srcset="assets/img/cupcakes-menta-800.jpg 800w, assets/img/cupcakes-menta-1200.jpg 1200w, assets/img/cupcakes-menta.jpg 1600w" sizes="(min-width:1000px) 20vw, 180px" alt="Cupcakes com cobertura verde-menta e granulado" loading="lazy"><span>Cupcakes de baunilha</span></li>
+      <li><img decoding="async" src="assets/img/pao-fatiado.jpg" srcset="assets/img/pao-fatiado-800.jpg 800w, assets/img/pao-fatiado-1200.jpg 1200w, assets/img/pao-fatiado.jpg 1600w" sizes="(min-width:1000px) 20vw, 180px" alt="Pão integral fatiado sobre tábua de madeira" loading="lazy"><span>Pão da casa</span></li>
+    </ul>
+    </noscript>
+  </div>
+</section>
+
+<!-- ============ 9. NÚMEROS ============ -->
+<section class="facts">
+  <ul>
+    <li class="reveal"><b>48h</b><span>de antecedência mínima para qualquer encomenda.</span></li>
+    <li class="reveal"><b>0</b><span>conservante, corante artificial ou gordura hidrogenada.</span></li>
+    <li class="reveal"><b>1</b><span>fornada por dia — para nenhum dia sair igual ao anterior.</span></li>
+  </ul>
+</section>
+
+<!-- ============ 10. COMO ENCOMENDAR ============ -->
+<section class="how" id="encomendar">
+  <div class="how__head">
+    <p class="eyebrow reveal">Sem carrinho, sem checkout</p>
+    <h2 class="h2 reveal">Como encomendar</h2>
+  </div>
+  <ol class="how__list">
+    <li class="reveal"><span class="how__n">01</span><h3>Escolha</h3><p>Olhe a vitrine e anote o que quiser. Se não estiver aqui, pergunte assim mesmo — a gente costuma dizer sim.</p></li>
+    <li class="reveal"><span class="how__n">02</span><h3>Chame no WhatsApp</h3><p>Mande a data, a quantidade e o endereço. Respondemos com o orçamento, o prazo e a forma de pagamento.</p></li>
+    <li class="reveal"><span class="how__n">03</span><h3>Receba</h3><p>Entregamos de terça a sábado. Bolo grande vai montado; sobremesa vai gelada, na caixa, pronta para servir.</p></li>
+  </ol>
+</section>
+
+<!-- ============ 11. ONDE ESTAMOS ============ -->
+<section class="where" data-scene="where">
+  <!-- fundo decorativo: entra escurecido a 42%, então pede menos pixels e só carrega perto da hora -->
+  <figure class="where__bg"><img decoding="async" alt=""
+    data-src="assets/img/rolls-canela-800.jpg"
+    data-srcset="assets/img/rolls-canela-480.jpg 480w, assets/img/rolls-canela-800.jpg 800w, assets/img/rolls-canela-1200.jpg 1200w"
+    sizes="55vw"></figure>
+  <div class="where__inner">
+    <h2 class="display reveal">Em lugar nenhum<br>e em toda parte</h2>
+    <p class="lede reveal">A Panem Nostrum não tem loja. A cozinha é fechada ao público e a produção é inteira por encomenda — é exatamente isso que mantém tudo fresco.</p>
+    <ul class="where__list reveal">
+      <li>Florianópolis</li><li>São José</li><li>Palhoça</li><li>Biguaçu</li>
+    </ul>
+    <p class="where__note reveal">Entregas de terça a sábado, das 9h às 18h. Fora dessa área, combinamos um ponto de retirada.</p>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ 12. CONTATO / RODAPÉ ============ -->
+<footer class="foot" id="contato">
+  <div class="foot__top">
+    <div class="foot__brand">
+      <!-- LOGO: mesmo arquivo do cabeçalho -->
+      <img class="foot__mark" src="assets/img/logo.svg" alt="" width="44" height="44" onerror="this.remove()">
+      <p class="foot__tag">Panem nostrum quotidianum<br><span>da nossa cozinha para a sua mesa</span></p>
+    </div>
+    <div class="foot__cols">
+      <div>
+        <h4>Falar com a gente</h4>
+        <ul>
+          <li><a href="https://wa.me/5548900000000" target="_blank" rel="noopener">WhatsApp (48) 90000-0000</a></li>
+          <li><a href="https://instagram.com/panemnostrum" target="_blank" rel="noopener">@panemnostrum</a></li>
+          <li><a href="mailto:ola@panemnostrum.com.br">ola@panemnostrum.com.br</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Atendimento</h4>
+        <ul>
+          <li>Terça a sábado, 9h–18h</li>
+          <li>Encomendas com 48h de antecedência</li>
+          <li>Cozinha fechada ao público</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <a class="btn btn--big" href="https://wa.me/5548900000000" target="_blank" rel="noopener">Fazer uma encomenda</a>
+  <p class="foot__legal">© <span data-year>2026</span> Panem Nostrum · Este site é uma vitrine e não realiza vendas. Os pedidos são fechados por WhatsApp.<br>Imagens ilustrativas.</p>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Panem Nostrum">
+  <!-- MARCA PROVISÓRIA — substitua este arquivo pelo logo definitivo -->
+  <circle cx="32" cy="32" r="30.4" fill="none" stroke="#F6EEE2" stroke-width="1" opacity=".34"/>
+  <path d="M12.6 41.4C12.6 30.2 21.3 22 32 22s19.4 8.2 19.4 19.4a2 2 0 0 1-2 2H14.6a2 2 0 0 1-2-2z"
+        fill="none" stroke="#F6EEE2" stroke-width="2" stroke-linejoin="round"/>
+  <g stroke="#E7CFA3" stroke-width="1.9" stroke-linecap="round">
+    <path d="M22.4 37.2 26.6 29.6"/>
+    <path d="M29.9 38.4 34.1 29.2"/>
+    <path d="M37.4 37.2 41.6 29.6"/>
+  </g>
+</svg>
